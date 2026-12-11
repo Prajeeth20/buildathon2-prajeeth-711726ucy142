@@ -5,7 +5,7 @@ messages = []
 
 
 @app.route("/")
-def home():
+def home():          
     return render_template("index.html", messages=messages)
 
 
@@ -29,4 +29,4 @@ def sign():
 
 
 if __name__ == "__main__":
-    app.run(debug=True, port=8000)
+    app.run(debug=True, port=8000)    
