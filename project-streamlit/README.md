@@ -1,20 +1,26 @@
-# 🚀 Project Name
+# 🎓 Student Performance Dashboard
 
-> **One sentence:** what does it do, and who is it for?
+> **One sentence:** A simple web application that allows students to enter their subject marks, calculate their total and average, and instantly check whether they have passed or need improvement.
 
-**Tool:** Streamlit · **Made by:** Your Name (Register No.) · **Event:** Buildathon 2
+**Tool:** Streamlit  
+**Made by:** prajeeth (711726ucy142)  
+**Event:** Buildathon 2
 
 ## ✨ Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Enter student name.
+- Input marks for three subjects (0–100).
+- Automatically calculate total marks.
+- Calculate and display average marks.
+- Display pass or improvement status based on the average.
+- Interactive and user-friendly dashboard.
 
 ## ▶️ How to run
+
 ```powershell
-# Install the library this project needs
+# Install the required libraries
 pip install -r requirements.txt
 
-# Start the app (opens in the browser)
+# Start the application
 streamlit run app.py
 ```
 
@@ -22,7 +28,16 @@ streamlit run app.py
 ![screenshot](screenshot.png)
 
 ## 🧠 What I learned
-- ...
+- Basics of Python programming.
+- Building web applications using Streamlit.
+- Collecting user input using Streamlit widgets.
+- Performing calculations using Python.
+- Using conditional statements to display results.
+- Creating an interactive dashboard with metrics and messages.
 
 ## 🔮 What I'd add next
-- ...
+- Add more subjects.
+- Display individual subject results.
+- Store student marks and records.
+- Add graphical performance charts.
+- Generate downloadable student result reports.
